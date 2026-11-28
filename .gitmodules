@@ -1,0 +1,3 @@
+[submodule "nova LLM model"]
+	path = nova LLM model
+	url = https://github.com/aryangaikwada-lab/nova-LLM-model.git
