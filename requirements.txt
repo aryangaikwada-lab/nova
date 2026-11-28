@@ -1,0 +1,38 @@
+﻿google-genai>=1.0.0
+python-dotenv>=1.0.0
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.14
+gTTS>=2.5.0
+edge-tts>=6.1.0
+pygame>=2.5.0
+ddgs>=9.0.0
+langdetect>=1.0.9
+PyAutoGUI>=0.9.54
+PyQt6>=6.6.0
+psutil>=5.9.0
+pycaw>=20240210
+sounddevice>=0.4.6
+numpy>=1.26.0
+pywin32>=306
+mss>=9.0.0
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+youtube-transcript-api>=1.0.0
+openai>=1.50.0
+spotipy>=2.25.0
+playwright>=1.50.0
+pillow>=10.0.0
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+PyGetWindow>=0.0.9
+torch>=2.0.0
+requests>=2.31.0
+# ── ML additions ──────────────────────────────────────────────────────────────
+openai-whisper>=20231117     # Offline speech recognition
+openwakeword>=0.6.0          # Wake-word detection ("hey nova")
+transformers>=4.40.0         # HuggingFace models (sentiment / emotion)
+deepface>=0.0.93             # Face recognition & emotion from webcam
+tf-keras>=2.16.0             # DeepFace backend
+ollama>=0.2.0                # Local LLM via Ollama (llama3, mistral, etc.)
+
